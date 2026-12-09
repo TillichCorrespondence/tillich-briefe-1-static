@@ -59,9 +59,9 @@
                     </dd>
                 </xsl:for-each>
             </xsl:if>
-            <xsl:if test=".//tei:note[@type='bio']">
+            <xsl:if test=".//tei:note[@type='bio' and @xml:lang='de']">
                 <dt>Kurzbiographie</dt>
-                <xsl:for-each select=".//tei:note[@type='bio']">
+                <xsl:for-each select=".//tei:note[@type='bio' and @xml:lang='de']">
                     <dd>
                         <xsl:value-of select=".//text()"/>
                     </dd>

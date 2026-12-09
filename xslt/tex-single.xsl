@@ -330,7 +330,7 @@
         {\small <xsl:if test="tei:birth/tei:date or tei:death/tei:date"> 
             (<xsl:if test="tei:birth/tei:date"><xsl:value-of select="tei:birth/tei:date"/></xsl:if>--<xsl:if test="tei:death/tei:date"><xsl:value-of select="tei:death/tei:date"/></xsl:if>)</xsl:if>
         <xsl:if test="tei:occupation"><xsl:text> </xsl:text><xsl:value-of select="tei:occupation"/>.</xsl:if>
-        <xsl:if test="tei:note[@type='bio']"><xsl:text> </xsl:text><xsl:apply-templates select="tei:note[@type='bio']/tei:p"/></xsl:if>
+        <xsl:if test="tei:note[@type='bio' and @xml:lang='de']"><xsl:text> </xsl:text><xsl:apply-templates select="tei:note[@type='bio' and @xml:lang='de']/tei:p"/></xsl:if>
         <xsl:if test="tei:idno[@type='gnd']"> [GND: \url{<xsl:value-of select="tei:idno[@type='gnd']"/>}]</xsl:if>}
         
     </xsl:template>
